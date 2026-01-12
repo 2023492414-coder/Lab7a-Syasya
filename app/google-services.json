@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234256601172",
+    "project_id": "lab7a-syasya",
+    "storage_bucket": "lab7a-syasya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234256601172:android:004a7ecaff9095d813ddc1",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_syasya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrOx4JjW1UQGlUuqQNZr5eirQ-H8fqq2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
